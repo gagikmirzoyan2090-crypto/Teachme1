@@ -15,7 +15,7 @@ import com.google.firebase.auth.FirebaseAuth;
 import com.google.firebase.auth.FirebaseUser;
 
 public class Register extends BaseActivity {
-//gago
+//gago1
     private EditText emailEdit, passwordEdit;
     private Button registerBtn;
     private TextView login, btnGuest;
