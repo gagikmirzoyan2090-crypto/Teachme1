@@ -1,0 +1,14 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <item name="tvTitle" type="id" />
+    <item name="tvQuestion" type="id" />
+    <item name="tvQuestionNumber" type="id" />
+    <item name="tvTimer" type="id" />
+    <item name="btnOption1" type="id" />
+    <item name="btnOption2" type="id" />
+    <item name="btnOption3" type="id" />
+    <item name="btnOption4" type="id" />
+    <item name="progressBar" type="id" />
+    <item name="btnGrade11_12" type="id" />
+    <item name="loginCard" type="id" />
+</resources>

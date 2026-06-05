@@ -1,0 +1,102 @@
+<resources>
+    <string name="app_name">TeachMe</string>
+    <string name="welcome">Բարի գալուստ</string>
+    <string name="app_subtitle">Բացահայտիր գիտելիքի աշխարհը</string>
+    <string name="app_description">Պատրա՞ստ ես սկսել քո ուսումնական արկածը</string>
+    <string name="start_now">Սկսել հիմա 🚀</string>
+
+    <string name="page3_title">Ի՞նչ ենք անում այսօր</string>
+    <string name="page3_subtitle">Ընտրիր ստորև նշվածներից մեկը</string>
+    <string name="camera">Տեսախցիկ</string>
+    <string name="camera_desc">Սկանավորիր և լուծիր</string>
+    <string name="tests">Թեստեր</string>
+    <string name="tests_desc">Ստուգիր գիտելիքներդ</string>
+    <string name="ai_helper">AI օգնական</string>
+    <string name="ai_desc">AI մարզիչ մաթեմատիկայի համար</string>
+    <string name="back">Հետ</string>
+
+    <string name="grade_selection_title">Ընտրեք դասարանը</string>
+    <string name="grade_1">1 դասարան</string>
+    <string name="grade_2">2 դասարան</string>
+    <string name="grade_3">3 դասարան</string>
+    <string name="grade_4">4 դասարան</string>
+    <string name="grade_5">5 դասարան</string>
+    <string name="grade_6">6 դասարան</string>
+    <string name="grade_7">7 դասարան</string>
+    <string name="grade_8">8 դասարան</string>
+    <string name="grade_9">9 դասարան</string>
+    <string name="grade_10">10 դասարան</string>
+    <string name="grade_11_12">11-12 դասարան</string>
+
+    <string name="math_1">Մաթեմատիկա 1</string>
+    <string name="math_2">Մաթեմատիկա 2</string>
+    <string name="math_3">Մաթեմատիկա 3</string>
+    <string name="math_4">Մաթեմատիկա 4</string>
+    <string name="math_5">Մաթեմատիկա 5</string>
+    <string name="math_6">Մաթեմատիկա 6</string>
+    <string name="math_7">Մաթեմատիկա 7</string>
+    <string name="math_8">Մաթեմատիկա 8</string>
+    <string name="math_9">Մաթեմատիկա 9</string>
+    <string name="math_10">Մաթեմատիկա 10</string>
+
+    <string name="question_placeholder">Հարցը այստեղ</string>
+    <string name="option_1">Տարբերակ 1</string>
+    <string name="option_2">Տարբերակ 2</string>
+    <string name="option_3">Տարբերակ 3</string>
+    <string name="option_4">Տարբերակ 4</string>
+    <string name="timer_default">60վրկ</string>
+    <string name="question_format">Հարց %1$d/%2$d</string>
+    <string name="timer_format">%1$dվրկ</string>
+
+    <string name="result_title">Արդյունք</string>
+    <string name="score_label">Քո հավաքած միավորները</string>
+    <string name="go_to_tests">Անցնել թեստերի էջ</string>
+    <string name="back_to_main">Վերադառնալ գլխավոր էջ</string>
+
+    <string name="excellent_job">Հիանալի է: Դուք գերազանցիկ եք:</string>
+    <string name="very_good_job">Շատ լավ է: Շարունակիր այդպես:</string>
+    <string name="good_job">Լավ է, բայց կարող ես ավելին:</string>
+    <string name="study_more">Ավելի շատ պարապիր, և ամեն ինչ կստացվի:</string>
+    <string name="great_job">Հիանալի աշխատանք:</string>
+
+    <string name="scan_result_title">Սկանավորման արդյունք</string>
+    <string name="rescan">Նորից սկանավորել</string>
+    <string name="no_text_found">Տեքստ չի հայտնաբերվել:</string>
+
+    <!-- Auth Strings -->
+    <string name="email">Էլ. հասցե</string>
+    <string name="password">Գաղտնաբառ</string>
+    <string name="fill_fields">Լրացրեք բոլոր դաշտերը</string>
+    <string name="login_success">Մուտքը հաջողվեց</string>
+    <string name="verify_email_warn">Խնդրում ենք նախ հաստատել ձեր էլ. հասցեն:\nՍտուգեք ձեր մուտքային արկղը:</string>
+    <string name="password_length_error">Գաղտնաբառը պետք է լինի առնվազն 6 նիշ</string>
+    <string name="verification_email_sent">Հաստատման նամակն ուղարկվել է %1$s հասցեին:\nԽնդրում ենք հաստատել նախքան մուտք գործելը:</string>
+    <string name="verification_email_failed">Չհաջողվեց ուղարկել հաստատման նամակը:</string>
+    <string name="scanning">Սկանավորվում է…</string>
+    <string name="scanned_text">Սկանավորված տեքստ</string>
+    <string name="ok">Լավ</string>
+    <string name="permission_denied">Թույլտվությունը մերժված է:</string>
+    <string name="guest">Guest</string>
+    <string name="creating_account">Հաշվի ստեղծում…</string>
+    <string name="logging_in">Մուտք…</string>
+    <string name="registration_failed">Գրանցումը ձախողվեց</string>
+    <string name="auth_failed">Նույնականացումը ձախողվեց</string>
+    <string name="join_teachme">Միացիր TeachMe-ին</string>
+    <string name="create_account_desc">Ստեղծեք հաշիվ՝ սովորելու համար</string>
+    <string name="already_have_account">Արդեն ունե՞ք հաշիվ: Մուտք գործել</string>
+    <string name="welcome_back">Բարի վերադարձ</string>
+    <string name="login_continue">Մուտք գործեք՝ շարունակելու համար</string>
+    <string name="no_account_register">Չունե՞ք հաշիվ: Գրանցվել</string>
+    <string name="align_math_problem">Տեղադրեք մաթեմատիկական խնդիրը շրջանակի մեջ</string>
+    <string name="create_account">Ստեղծել հաշիվ</string>
+    <string name="login">Մուտք</string>
+    <string name="send_message">Ուղարկել</string>
+
+    <!-- AI Coach Strings -->
+    <string name="ai_coach_title">AI Օգնական</string>
+    <string name="ai_coach_hint">Գրեք ձեր մաթեմատիկական հարցը...</string>
+    <string name="ai_coach_welcome">Բարև: Ես ձեր AI օգնականն եմ: Կարող եմ օգնել լուծել մաթեմատիկական խնդիրներ և տրամադրել մանրամասն բացատրություններ: Ինչո՞վ կարող եմ օգնել այսօր:</string>
+    <string name="ai_coach_error">Սխալ. Խնդրում ենք ստուգել ձեր ինտերնետային կապը կամ API բանալին:</string>
+    <string name="ai_coach_typing">AI-ը մտածում է…</string>
+    <string name="ai_coach_system_instruction">Դուք փորձառու մաթեմատիկայի ուսուցիչ եք: Тրամադրեք կառուցվածքային, քայլ առ քայլ պատասխաններ: Պատասխանեք հայերեն լեզվով:</string>
+</resources>

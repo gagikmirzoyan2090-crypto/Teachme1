@@ -1,0 +1,86 @@
+<resources>
+    <string name="app_name">TeachMe</string>
+    <string name="welcome">Добро пожаловать</string>
+    <string name="app_subtitle">Открой мир знаний</string>
+    <string name="app_description">Готовы начать свое учебное приключение?</string>
+    <string name="start_now">Начать сейчас 🚀</string>
+
+    <string name="page3_title">Что мы делаем сегодня?</string>
+    <string name="page3_subtitle">Выберите один из вариантов ниже</string>
+    <string name="camera">Камера</string>
+    <string name="camera_desc">Сканируй и решай</string>
+    <string name="tests">Тесты</string>
+    <string name="tests_desc">Проверь свои знания</string>
+    <string name="ai_helper">ИИ Помощник</string>
+    <string name="ai_desc">ИИ-тренер по математике</string>
+    <string name="back">Назад</string>
+
+    <string name="grade_selection_title">Выберите класс</string>
+    <string name="grade_1">1 класс</string>
+    <string name="grade_2">2 класс</string>
+    <string name="grade_3">3 класс</string>
+    <string name="grade_4">4 класс</string>
+    <string name="grade_5">5 класс</string>
+    <string name="grade_6">6 класс</string>
+    <string name="grade_7">7 класс</string>
+    <string name="grade_8">8 класс</string>
+    <string name="grade_9">9 класс</string>
+    <string name="grade_10">10 класс</string>
+    <string name="grade_11_12">11-12 классы</string>
+
+    <string name="math_1">Математика 1</string>
+    <string name="math_2">Математика 2</string>
+    <string name="math_3">Математика 3</string>
+    <string name="math_4">Математика 4</string>
+    <string name="math_5">Математика 5</string>
+    <string name="math_6">Математика 6</string>
+    <string name="math_7">Математика 7</string>
+    <string name="math_8">Математика 8</string>
+    <string name="math_9">Математика 9</string>
+    <string name="math_10">Математика 10</string>
+
+    <string name="question_placeholder">Вопрос здесь</string>
+    <string name="option_1">Вариант 1</string>
+    <string name="option_2">Вариант 2</string>
+    <string name="option_3">Вариант 3</string>
+    <string name="option_4">Вариант 4</string>
+    <string name="timer_default">60сек</string>
+    <string name="question_format">Вопрос %1$d/%2$d</string>
+    <string name="timer_format">%1$dсек</string>
+
+    <string name="result_title">Результат</string>
+    <string name="score_label">Ваш итоговый балл</string>
+    <string name="go_to_tests">Перейти к тестам</string>
+    <string name="back_to_main">Вернуться на главную</string>
+
+    <string name="excellent_job">Отлично! Ты лучший ученик!</string>
+    <string name="very_good_job">Очень хорошо! Так держать!</string>
+    <string name="good_job">Хорошо, но ты можешь лучше!</string>
+    <string name="study_more">Учись больше, и все получится!</string>
+    <string name="great_job">Отличная работа!</string>
+
+    <string name="scan_result_title">Результат сканирования</string>
+    <string name="rescan">Сканировать снова</string>
+    <string name="no_text_found">Текст не найден.</string>
+
+    <!-- Auth Strings -->
+    <string name="fill_fields">Заполните все поля</string>
+    <string name="login_success">Вход выполнен успешно</string>
+    <string name="verify_email_warn">Пожалуйста, сначала подтвердите свой email.\nПроверьте папку входящие.</string>
+    <string name="password_length_error">Пароль должен содержать не менее 6 символов</string>
+    <string name="verification_email_sent">Письмо с подтверждением отправлено на %1$s.\nПожалуйста, подтвердите перед входом.</string>
+    <string name="verification_email_failed">Не удалось отправить письмо с подтверждением.</string>
+    <string name="scanning">Сканирование...</string>
+    <string name="scanned_text">Отсканированный текст</string>
+    <string name="ok">ОК</string>
+    <string name="permission_denied">В разрешении отказано.</string>
+    <string name="guest">Гость</string>
+
+    <!-- AI Coach Strings -->
+    <string name="ai_coach_title">ИИ Помощник</string>
+    <string name="ai_coach_hint">Введите ваш математический вопрос…</string>
+    <string name="ai_coach_welcome">Здравствуйте! Я ваш ИИ-помощник. Я помогу вам решить математические задачи и дам подробные объяснения. Чем могу помочь сегодня?</string>
+    <string name="ai_coach_error">Ошибка: Пожалуйста, проверьте подключение к интернету или API-ключ.</string>
+    <string name="ai_coach_typing">ИИ думает…</string>
+    <string name="ai_coach_system_instruction">Вы опытный учитель математики. Давайте структурированные, пошаговые ответы. Отвечайте на русском языке.</string>
+</resources>
